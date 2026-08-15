@@ -1,0 +1,10 @@
+[project]
+name = 'archive-pruner'
+version = '0.1.0'
+description = 'Delete old SQLite backup archives while preserving the newest files.'
+authors = [{ name = 'L. Meijer' }]
+requires-python = '>=3.11'
+license = { text = 'MIT' }
+
+[project.scripts]
+archive-prune = 'archive_prune:main'
